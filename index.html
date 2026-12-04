@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nexor Estates — Find a Property That Fits Your Life</title>
+<meta name="description" content="Modern homes, prime locations and smart investment opportunities. Buy, sell, rent and invest with Nexor Estates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10M10 20v-6h4v6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-5.6 7-11.2A7 7 0 0 0 5 9.8C5 15.4 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="9.8" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.4 3 7.6 7 9.5 4-1.9 7-5.1 7-9.5V6l-7-3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m8.8 12 2.3 2.3 4.2-4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="5.5" cy="10" r="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="18.5" cy="10" r="2.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M6.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5M1.8 18c0-2 1.4-3.6 3.7-3.8M22.2 18c0-2-1.4-3.6-3.7-3.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><rect x="3.5" y="12" width="4" height="8" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="10" y="7" width="4" height="13" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="16.5" y="3" width="4" height="17" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-4.7-8-10.2A4.3 4.3 0 0 1 12 7.5a4.3 4.3 0 0 1 8 2.3C20 15.3 12 20 12 20Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m9 14 -1.5 7 4.5-2.5 4.5 2.5L15 14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="M5 4h10l4 4v12H5V4Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.5 15.5 15 9l1.5 1.5L10 17l-2 .5.5-2Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><rect x="3" y="13" width="4" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="17" y="13" width="4" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M19 19c0 1.5-1.5 2-4 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 18V7M3 14h18v4M21 14v-2.5a2.5 2.5 0 0 0-2.5-2.5H11v5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-bath" viewBox="0 0 24 24"><path d="M3 12h18v2a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-2ZM6 12V6a2 2 0 0 1 4 0M7 19l-1 2M17 19l1 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-area" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-logo" viewBox="0 0 40 40"><path d="M5 19 20 5l15 14" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 17v17h8V24h4v10h8V17" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="top">
+  <div class="wrap header-in">
+    <a href="#top" class="logo" aria-label="Nexor Real Estate">
+      <svg class="logo-mark"><use href="#i-logo"/></svg>
+      <span class="logo-text"><b>Nexor</b><small>Real Estate</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#top" class="active">Home</a>
+      <a href="#listings">Properties</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn-dark header-cta">List Your Property <svg class="ico"><use href="#i-arrow"/></svg></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap">
+    <h1 class="hero-title"><span class="split">Nexor Estates</span></h1>
+  </div>
+  <div class="hero-stage">
+    <div class="hero-media" id="heroMedia">
+      <video id="heroVideo" autoplay muted loop playsinline preload="auto"
+             poster="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=2400&q=90">
+        <!-- Put your own HD file at assets/hero.mp4 (1080p+). Add more <source> lines below for other formats/CDN links. -->
+        <source src="assets/hero.mp4" type="video/mp4">
+        <source src="assets/hero.webm" type="video/webm">
+      </video>
+      <img class="hero-poster" src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=2400&q=90" alt="Modern luxury home at golden hour" fetchpriority="high">
+    </div>
+    <div class="wrap hero-copy">
+      <p class="eyebrow-spaced reveal">Buy / Sell / Invest</p>
+      <h2 class="hero-sub reveal d1">Find a Property<br>That Fits<br><em>Your Life</em></h2>
+      <p class="hero-p reveal d2">Modern homes, prime locations,<br>and smart investment opportunities.</p>
+      <a href="#listings" class="btn btn-dark reveal d3">Explore Properties <svg class="ico"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat reveal"><b data-count="1200" data-suffix="+">1,200+</b><span>Properties Sold</span></div>
+      <div class="stat reveal d1"><b data-count="15" data-suffix="+">15+</b><span>Years of Experience</span></div>
+      <div class="stat reveal d2"><b data-count="8" data-pad="2">08</b><span>Locations</span></div>
+      <div class="stat reveal d3"><b data-count="98" data-suffix="%">98%</b><span>Client Satisfaction</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPROACH ============ -->
+<section class="approach section" id="services">
+  <div class="wrap approach-grid">
+    <div class="ap-left">
+      <p class="eyebrow reveal"><i></i>Our Approach</p>
+      <h2 class="h2 reveal d1">A Smarter<br>Way to Buy<br>or Sell <em>Property</em></h2>
+      <figure class="ap-img reveal d2 img-box"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=88" alt="Warm modern living room" loading="lazy"></figure>
+    </div>
+    <div class="ap-mid reveal d1">
+      <p class="lead">We make real estate simple, transparent, and tailored to your goals — whether you're buying your first home, selling a property, or building an investment portfolio.</p>
+      <ul class="checks">
+        <li><svg><use href="#i-check"/></svg>Personalized Guidance</li>
+        <li><svg><use href="#i-check"/></svg>Verified Listings</li>
+        <li><svg><use href="#i-check"/></svg>Market Insights</li>
+        <li><svg><use href="#i-check"/></svg>End-to-End Support</li>
+      </ul>
+      <a href="#contact" class="btn btn-red">Get Expert Advice <svg class="ico"><use href="#i-arrow"/></svg></a>
+    </div>
+    <figure class="ap-tall reveal d2 img-box">
+      <img data-parallax src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=88" alt="Contemporary home with red accent wall" loading="lazy">
+      <div class="badge b-top"><b>50K+</b><span>Happy Clients</span></div>
+      <div class="badge b-bot"><b>85%</b><span>Repeat Clients</span></div>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="process section">
+  <div class="wrap">
+    <p class="eyebrow reveal"><i></i>Our Process</p>
+    <div class="process-head">
+      <h2 class="h2 reveal d1">Buying or Selling?<br><em>We Make It Simple.</em></h2>
+      <div class="tabs reveal d2" role="tablist">
+        <button class="tab active" role="tab" data-tab="0"><svg><use href="#i-home"/></svg>Find Property</button>
+        <button class="tab" role="tab" data-tab="1"><svg><use href="#i-cal"/></svg>Schedule Visit</button>
+        <button class="tab" role="tab" data-tab="2"><svg><use href="#i-edit"/></svg>Get Assistance</button>
+        <button class="tab" role="tab" data-tab="3"><svg><use href="#i-heart"/></svg>Close the Deal</button>
+      </div>
+    </div>
+    <div class="process-body">
+      <div class="process-copy">
+        <h3 id="pTitle">Understand Your Needs</h3>
+        <p id="pText">We take the time to listen, understand your goals, and recommend the right properties for you.</p>
+        <a href="#contact" class="btn btn-red" id="pBtn">Talk to an Expert <svg class="ico"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="process-media img-box reveal d1">
+        <img id="pImg" src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=2000&q=88" alt="Handshake closing a property deal" loading="lazy">
+      </div>
+    </div>
+    <div class="trust reveal">
+      <div><svg><use href="#i-pin"/></svg><span>Prime Locations</span></div>
+      <div><svg><use href="#i-shield"/></svg><span>Verified Listings</span></div>
+      <div><svg><use href="#i-users"/></svg><span>Expert Guidance</span></div>
+      <div><svg><use href="#i-chart"/></svg><span>Better Investment</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURED LISTINGS ============ -->
+<section class="listings section" id="listings">
+  <div class="wrap">
+    <div class="list-head">
+      <div>
+        <p class="eyebrow reveal"><i></i>Featured Properties</p>
+        <h2 class="h2 reveal d1">Explore Our<br><em>Premium Listings</em></h2>
+      </div>
+      <p class="muted-p reveal d1">Discover handpicked properties in prime locations — from modern homes to high-return investments.</p>
+      <div class="arrows reveal d2">
+        <button class="arrow" id="prev" aria-label="Previous"><svg><use href="#i-left"/></svg></button>
+        <button class="arrow on" id="next" aria-label="Next"><svg><use href="#i-right"/></svg></button>
+      </div>
+    </div>
+    <div class="cards" id="cards">
+      <article class="card">
+        <div class="card-img img-box"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1400&q=88" alt="Modern Family Home" loading="lazy"><span class="tag">For Sale</span><button class="fav" aria-label="Save"><svg><use href="#i-heart"/></svg></button></div>
+        <div class="card-row"><div><h4>Modern Family Home</h4><p><svg><use href="#i-pin"/></svg>Bahria Town, Islamabad</p></div><b>PKR 48M</b></div>
+        <div class="meta"><span><svg><use href="#i-bed"/></svg>4 Beds</span><span><svg><use href="#i-bath"/></svg>4 Baths</span><span><svg><use href="#i-area"/></svg>5,200 sq ft</span></div>
+      </article>
+      <article class="card">
+        <div class="card-img img-box"><img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1400&q=88" alt="Luxury Apartment" loading="lazy"><span class="tag">For Rent</span><button class="fav" aria-label="Save"><svg><use href="#i-heart"/></svg></button></div>
+        <div class="card-row"><div><h4>Luxury Apartment</h4><p><svg><use href="#i-pin"/></svg>Gulberg, Lahore</p></div><b>PKR 220K<small>/mo</small></b></div>
+        <div class="meta"><span><svg><use href="#i-bed"/></svg>3 Beds</span><span><svg><use href="#i-bath"/></svg>3 Baths</span><span><svg><use href="#i-area"/></svg>2,400 sq ft</span></div>
+      </article>
+      <article class="card">
+        <div class="card-img img-box"><img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1400&q=88" alt="Prime Villa" loading="lazy"><span class="tag">Investment</span><button class="fav" aria-label="Save"><svg><use href="#i-heart"/></svg></button></div>
+        <div class="card-row"><div><h4>Prime Villa</h4><p><svg><use href="#i-pin"/></svg>DHA, Karachi</p></div><b>PKR 95M</b></div>
+        <div class="meta"><span><svg><use href="#i-bed"/></svg>5 Beds</span><span><svg><use href="#i-bath"/></svg>5 Baths</span><span><svg><use href="#i-area"/></svg>7,000 sq ft</span></div>
+      </article>
+      <article class="card">
+        <div class="card-img img-box"><img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1400&q=88" alt="Garden Residence" loading="lazy"><span class="tag">For Sale</span><button class="fav" aria-label="Save"><svg><use href="#i-heart"/></svg></button></div>
+        <div class="card-row"><div><h4>Garden Residence</h4><p><svg><use href="#i-pin"/></svg>F-7, Islamabad</p></div><b>PKR 62M</b></div>
+        <div class="meta"><span><svg><use href="#i-bed"/></svg>4 Beds</span><span><svg><use href="#i-bath"/></svg>3 Baths</span><span><svg><use href="#i-area"/></svg>4,600 sq ft</span></div>
+      </article>
+    </div>
+
+    <div class="banner reveal">
+      <div class="banner-t"><small>Why Choose Us</small><h3>Your Trusted<br>Real Estate Partner</h3></div>
+      <div class="banner-i">
+        <div><svg><use href="#i-award"/></svg>Market<br>Expertise</div>
+        <div><svg><use href="#i-layers"/></svg>Wide<br>Property Range</div>
+        <div><svg><use href="#i-heart"/></svg>End-to-End<br>Support</div>
+      </div>
+      <a href="#contact" class="btn btn-white">Get a Consultation <svg class="ico"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SUCCESS STORIES ============ -->
+<section class="stories section">
+  <div class="wrap">
+    <div class="center-head">
+      <p class="eyebrow c reveal"><i></i>Success Stories<i></i></p>
+      <h2 class="h2 reveal d1">Real Properties, <em>Real Results</em></h2>
+      <p class="muted-p reveal d2">A glimpse of our recent transactions and the value we've delivered<br>for our clients and investors.</p>
+    </div>
+    <div class="story-row">
+      <article class="story img-box reveal"><img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?auto=format&fit=crop&w=1400&q=88" alt="Luxury Villa" loading="lazy"><span class="tag glass">Sold</span><div class="story-cap"><h4>Luxury Villa</h4><p><svg><use href="#i-pin"/></svg>DHA, Lahore</p></div></article>
+      <article class="story big img-box reveal d1"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=88" alt="Premium Apartment" loading="lazy"><span class="tag glass">Rented</span><div class="story-cap"><h4>Premium Apartment</h4><p><svg><use href="#i-pin"/></svg>Gulberg, Lahore</p></div></article>
+      <article class="story img-box reveal d2"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=88" alt="Commercial Property" loading="lazy"><span class="tag glass">Invested</span><div class="story-cap"><h4>Commercial Property</h4><p><svg><use href="#i-pin"/></svg>Blue Area, Islamabad</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERTISE ============ -->
+<section class="expertise">
+  <div class="wrap">
+    <div class="exp-box reveal">
+      <small>Our Expertise</small>
+      <h2>Complete Real Estate<br><span>Solutions</span></h2>
+      <div class="exp-cards">
+        <div class="exp"><svg><use href="#i-home"/></svg><b>01</b><h4>Buy &amp; Sell</h4><p>Hassle-free property transactions</p></div>
+        <div class="exp hl"><svg><use href="#i-layers"/></svg><b>02</b><h4>Invest</h4><p>High-potential investment opportunities</p></div>
+        <div class="exp"><svg><use href="#i-pin"/></svg><b>03</b><h4>Rent</h4><p>Find the right space for your needs</p></div>
+        <div class="exp"><svg><use href="#i-heart"/></svg><b>04</b><h4>Property Advisory</h4><p>Expert guidance for better decisions</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about section" id="about">
+  <div class="wrap">
+    <div class="about-top">
+      <p class="eyebrow reveal"><i></i>About Nexor Estates</p>
+      <div>
+        <h2 class="h2 reveal d1">A Full-Service Real Estate Partner<br>for <em>Buying, Selling, Renting &amp; Investment.</em></h2>
+        <p class="muted-p reveal d2">We handle every step of your property journey with expertise, transparency,<br>and a personalized approach.</p>
+      </div>
+    </div>
+    <div class="about-stats">
+      <div class="reveal"><b data-count="2012" data-nocomma="1">2012</b><span>Year Established</span></div>
+      <div class="reveal d1"><b data-count="72" data-suffix="+">72+</b><span>Expert Team Members</span></div>
+      <div class="reveal d2"><b data-count="164" data-suffix="+">164+</b><span>Projects Completed</span></div>
+      <div class="reveal d3"><b data-count="2637" data-suffix="+">2,637+</b><span>Happy Clients</span></div>
+    </div>
+    <div class="gallery">
+      <div class="g img-box reveal"><img src="https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?auto=format&fit=crop&w=1200&q=88" alt="Modern home" loading="lazy"></div>
+      <div class="g img-box reveal d1"><img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1200&q=88" alt="White modern house" loading="lazy"></div>
+      <a href="#listings" class="g discover img-box reveal d2"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=88" alt="Interior" loading="lazy"><span>Discover<br>Our Properties</span><i><svg><use href="#i-arrow"/></svg></i></a>
+      <div class="g img-box reveal d3"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=88" alt="Stone and glass house" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY ============ -->
+<section class="why section">
+  <div class="wrap why-grid">
+    <div>
+      <p class="eyebrow reveal"><i></i>Why Choose Nexor Estates</p>
+      <h2 class="h2 reveal d1">More Than Properties,<br><em>A Trusted Partner.</em></h2>
+      <p class="muted-p reveal d2">Local market knowledge, personalized guidance, and end-to-end support for a seamless real estate experience.</p>
+      <div class="why-feats">
+        <div class="wf reveal"><span><svg><use href="#i-shield"/></svg></span><div><b>Trusted &amp; Transparent</b><p>Clear process, no hidden details.</p></div></div>
+        <div class="wf reveal d1"><span><svg><use href="#i-layers"/></svg></span><div><b>Diverse Portfolio</b><p>Homes, apartments, commercial &amp; investment properties.</p></div></div>
+        <div class="wf reveal d2"><span><svg><use href="#i-users"/></svg></span><div><b>Expert Guidance</b><p>Market insights and tailored recommendations.</p></div></div>
+        <div class="wf reveal d3"><span><svg><use href="#i-headset"/></svg></span><div><b>End-to-End Support</b><p>From search to handover and beyond.</p></div></div>
+      </div>
+      <a href="#contact" class="btn btn-red reveal">Get Started Today <svg class="ico"><use href="#i-arrow"/></svg></a>
+    </div>
+    <figure class="why-img img-box reveal d1"><img data-parallax src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1600&q=88" alt="Modern home at dusk" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta" id="contact">
+  <div class="wrap">
+    <div class="cta-box reveal">
+      <svg class="cta-ico"><use href="#i-cal"/></svg>
+      <h3>Book a Free<br>Consultation</h3>
+      <p>Let's discuss your real estate goals and find the right opportunities for you.</p>
+      <a href="mailto:info@nexorestates.com" class="btn btn-white">Schedule a Call <svg class="ico"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap foot-grid">
+    <div class="f-brand">
+      <a href="#top" class="logo light"><svg class="logo-mark"><use href="#i-logo"/></svg><span class="logo-text"><b>Nexor Estates</b></span></a>
+      <p>Your trusted real estate partner for buying, selling, renting, and investment opportunities.</p>
+    </div>
+    <div><h5>Quick Links</h5><a href="#top">Home</a><a href="#listings">Properties</a><a href="#services">Services</a><a href="#about">About Us</a><a href="#contact">Contact</a></div>
+    <div><h5>Our Services</h5><a href="#services">Buy &amp; Sell</a><a href="#services">Invest</a><a href="#services">Rent</a><a href="#services">Property Advisory</a></div>
+    <div><h5>Contact Us</h5><a href="tel:+923001234567"><svg><use href="#i-phone"/></svg>+92 300 123 4567</a><a href="mailto:info@nexorestates.com"><svg><use href="#i-mail"/></svg>info@nexorestates.com</a><a href="#"><svg><use href="#i-pin"/></svg>Blue Area, Islamabad, Pakistan</a></div>
+    <div><h5>Stay Updated</h5><p class="small">Get new property listings, market insights, and investment opportunities.</p>
+      <form class="news" id="news"><input type="email" placeholder="Enter your email" required aria-label="Email"><button aria-label="Subscribe"><svg><use href="#i-arrow"/></svg></button></form>
+      <p class="small ok" id="newsOk" hidden>Thanks — you're subscribed!</p></div>
+  </div>
+  <div class="wrap foot-bot"><span>© <span id="yr">2026</span> Nexor Estates. All rights reserved.</span><span><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="#">Sitemap</a></span></div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
